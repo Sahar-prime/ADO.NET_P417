@@ -289,15 +289,3 @@ namespace DZ_04_1
         }
     }
 }
-
-/*
- * В App.config
- * <connectionStrings>
-		<add name="CoffeeShopConn"
-             connectionString="Data Source=.\SQLDEVELOPER;
-			 Initial Catalog=CoffeeShopDB;
-			 Integrated Security=True;
-			 TrustServerCertificate=True;"
-             providerName="System.Data.SqlClient" />
-	</connectionStrings>
- */

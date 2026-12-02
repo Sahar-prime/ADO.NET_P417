@@ -287,15 +287,3 @@ namespace DZ_04_2
         }
     }
 }
-
-/*
- * В App.config
- * <connectionStrings>
-		<add name="TeaShopConn"
-             connectionString="Data Source=.\SQLDEVELOPER;
-			 Initial Catalog=TeaShopDB;
-			 Integrated Security=True;
-			 TrustServerCertificate=True;"
-             providerName="System.Data.SqlClient" />
-	</connectionStrings>
- */

@@ -379,3 +379,16 @@ FodyWeavers.xsd
 /DZ_04_1/Properties/AssemblyInfo.cs
 /DZ_04_1/App.config
 /DZ_04_1/packages.config
+/AdoNetSample4/Properties/AssemblyInfo.cs
+/AdoNetSample4/Properties/Settings.Designer.cs
+/AdoNetSample4/Properties/Settings.Designer.cs
+/AdoNetSample4/Properties/Settings.settings
+/AdoNetSample4/Properties/Resources.Designer.cs
+/AdoNetSample4/Properties/Resources.resx
+/AdoNetSample4/packages.config
+/Oledb_Project/Properties/AssemblyInfo.cs
+/Oledb_Project/Properties/Resources.Designer.cs
+/Oledb_Project/Properties/Resources.resx
+/Oledb_Project/Properties/Settings.Designer.cs
+/Oledb_Project/Properties/Settings.settings
+/Oledb_Project/packages.config

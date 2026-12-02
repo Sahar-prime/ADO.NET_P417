@@ -6,7 +6,7 @@
     <Project Path="DZ_04_1/DZ_04_1.csproj" Id="98a1216a-7a57-49f3-b0d8-4d011d5a4d5e" />
     <Project Path="DZ_04_2/DZ_04_2.csproj" Id="af82a0eb-9fb1-43f6-a053-d9f1477f440b" />
   </Folder>
-  <Project Path="../AdoNetSample4/AdoNetSample4/AdoNetSample4.csproj" Id="49b585b4-09e0-46fa-9fa6-6ad5acfcbce9" />
-  <Project Path="../Oledb_Project/Oledb_Project/Oledb_Project.csproj" Id="5cf35ec2-632d-42a0-a5dd-2d479c8f1710" />
+  <Project Path="AdoNetSample4/AdoNetSample4.csproj" Id="865367d6-92b8-4ffd-ac74-dfe698ac38d0" />
   <Project Path="ADO_NET/ADO_NET.csproj" Id="9b6d89dc-35f0-4e58-b8ad-59c57f27f11d" />
+  <Project Path="Oledb_Project/Oledb_Project.csproj" Id="80e89755-8478-4525-bda3-93601c0fa605" />
 </Solution>

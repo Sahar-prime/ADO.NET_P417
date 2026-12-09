@@ -1,12 +1,15 @@
 <Solution>
   <Folder Name="/DZ/">
-    <Project Path="DZ_01/DZ_01.csproj" Id="816fcf0f-55da-4412-ab76-1ca6c1bc14e7" />
-    <Project Path="DZ_02/DZ_02.csproj" Id="99346124-17d0-45bf-93e5-a7f2bf7ce63c" />
-    <Project Path="DZ_03/DZ_03.csproj" Id="09d235a5-eb40-4b6f-a016-f9eb691aedf1" />
-    <Project Path="DZ_04_1/DZ_04_1.csproj" Id="98a1216a-7a57-49f3-b0d8-4d011d5a4d5e" />
-    <Project Path="DZ_04_2/DZ_04_2.csproj" Id="af82a0eb-9fb1-43f6-a053-d9f1477f440b" />
+    <Project Path="DZ/DZ_01/DZ_01.csproj" Id="ce52912b-b3c0-4693-b069-f598608bbed8" />
+    <Project Path="DZ/DZ_02/DZ_02.csproj" Id="99346124-17d0-45bf-93e5-a7f2bf7ce63c" />
+    <Project Path="DZ/DZ_03/DZ_03.csproj" Id="2c401cad-2655-4c17-88d4-ab87744ea682" />
+    <Project Path="DZ/DZ_04_1/DZ_04_1.csproj" Id="98a1216a-7a57-49f3-b0d8-4d011d5a4d5e" />
+    <Project Path="DZ/DZ_04_2/DZ_04_2.csproj" Id="af82a0eb-9fb1-43f6-a053-d9f1477f440b" />
   </Folder>
   <Project Path="AdoNetSample4/AdoNetSample4.csproj" Id="865367d6-92b8-4ffd-ac74-dfe698ac38d0" />
   <Project Path="ADO_NET/ADO_NET.csproj" Id="9b6d89dc-35f0-4e58-b8ad-59c57f27f11d" />
+  <Project Path="AppConfigDecrypt/AppConfigDecrypt.csproj" Id="4e00e873-4a4c-405b-a2d7-7121a38ba015" />
+  <Project Path="LibraryDbFirst/LibraryDbFirst.csproj" Id="8bf51bc3-99fa-4d14-8e00-28760cbc4d83" />
+  <Project Path="LinqTest1/LinqTest1.csproj" Id="09453cfc-f4c3-4c8b-8fa0-f99bed2cc9e9" />
   <Project Path="Oledb_Project/Oledb_Project.csproj" Id="80e89755-8478-4525-bda3-93601c0fa605" />
 </Solution>

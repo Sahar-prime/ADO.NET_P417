@@ -18,7 +18,7 @@ namespace ItemsApp
                 = ConfigurationManager.ConnectionStrings[connectionName];
             if (settings == null)
             {
-                throw new 
+                throw new
                     InvalidOperationException("Строка подключения '"
                     + connectionName + "' не найдена в App.config.");
             }
@@ -28,7 +28,7 @@ namespace ItemsApp
             _connectionString = settings.ConnectionString;
 
             Console.WriteLine("\n[Система] Активная БД: "
-                + connectionName + " (Провайдер: " 
+                + connectionName + " (Провайдер: "
                 + settings.ProviderName + ")");
         }
 
@@ -43,7 +43,7 @@ namespace ItemsApp
             DbConnection connection = _factory.CreateConnection();
             if (connection == null)
             {
-                throw new 
+                throw new
                     InvalidOperationException("Не удалось создать подключение.");
             }
 
@@ -83,7 +83,7 @@ namespace ItemsApp
 
             sw.Stop();
             Console.WriteLine(
-                string.Format("[Таймер] Запрос выполнен за: {0:F4} сек.", 
+                string.Format("[Таймер] Запрос выполнен за: {0:F4} сек.",
                 sw.Elapsed.TotalSeconds));
         }
 

@@ -412,3 +412,9 @@ FodyWeavers.xsd
 /LinqTest1/packages.config
 /LibraryDbFirst/packages.config
 /LibraryDbFirst/Properties/AssemblyInfo.cs
+/LibraryDbFirst_in_WinForms/Properties/AssemblyInfo.cs
+/LibraryDbFirst_in_WinForms/Properties/Resources.Designer.cs
+/LibraryDbFirst_in_WinForms/Properties/Resources.resx
+/LibraryDbFirst_in_WinForms/Properties/Settings.Designer.cs
+/LibraryDbFirst_in_WinForms/Properties/Settings.settings
+/LibraryDbFirst_in_WinForms/packages.config

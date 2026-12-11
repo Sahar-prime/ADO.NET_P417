@@ -15,8 +15,10 @@ namespace LibraryDbFirst
     
     public partial class LibraryEntities : DbContext
     {
-        public LibraryEntities() 
-            : base("name=LibraryEntities") { }
+        public LibraryEntities()
+            : base("name=LibraryEntities")
+        {
+        }
     
         protected override void OnModelCreating(DbModelBuilder modelBuilder)
         {

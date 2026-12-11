@@ -4,7 +4,7 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="f53d2bc363bc490ca667ce1c709b9818" Name="Diagram1">
+      <Diagram DiagramId="f53d2bc363bc490ca667ce1c709b9818" Name="Diagram1" ZoomLevel="95">
         <EntityTypeShape EntityType="LibraryDbModel.Author" Width="1.5" PointX="0.75" PointY="1.375" IsExpanded="true" />
         <EntityTypeShape EntityType="LibraryDbModel.Book" Width="1.5" PointX="3.25" PointY="1.125" IsExpanded="true" />
         <EntityTypeShape EntityType="LibraryDbModel.Publisher" Width="1.5" PointX="5.875" PointY="2" IsExpanded="true" />

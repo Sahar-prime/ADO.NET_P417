@@ -418,3 +418,9 @@ FodyWeavers.xsd
 /LibraryDbFirst_in_WinForms/Properties/Settings.Designer.cs
 /LibraryDbFirst_in_WinForms/Properties/Settings.settings
 /LibraryDbFirst_in_WinForms/packages.config
+/BookStore/packages.config
+/BookStore/Properties/AssemblyInfo.cs
+/BookStore/Properties/Resources.Designer.cs
+/BookStore/Properties/Resources.resx
+/BookStore/Properties/Settings.Designer.cs
+/BookStore/Properties/Settings.settings

@@ -9,6 +9,7 @@
   <Project Path="AdoNetSample4/AdoNetSample4.csproj" Id="865367d6-92b8-4ffd-ac74-dfe698ac38d0" />
   <Project Path="ADO_NET/ADO_NET.csproj" Id="9b6d89dc-35f0-4e58-b8ad-59c57f27f11d" />
   <Project Path="AppConfigDecrypt/AppConfigDecrypt.csproj" Id="4e00e873-4a4c-405b-a2d7-7121a38ba015" />
+  <Project Path="BookStore/BookStore.csproj" Id="19146220-f5d9-4584-ad82-64f89ff6eb40" />
   <Project Path="LibraryDbFirst/LibraryDbFirst.csproj" Id="8bf51bc3-99fa-4d14-8e00-28760cbc4d83" />
   <Project Path="LibraryDbFirst_in_WinForms/LibraryDbFirst_in_WinForms.csproj" Id="6e55c09a-da47-49c2-bb19-4765c6b29548" />
   <Project Path="LinqTest1/LinqTest1.csproj" Id="09453cfc-f4c3-4c8b-8fa0-f99bed2cc9e9" />

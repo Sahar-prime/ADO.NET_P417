@@ -5,6 +5,7 @@
     <Project Path="DZ/DZ_03/DZ_03.csproj" Id="2c401cad-2655-4c17-88d4-ab87744ea682" />
     <Project Path="DZ/DZ_04_1/DZ_04_1.csproj" Id="98a1216a-7a57-49f3-b0d8-4d011d5a4d5e" />
     <Project Path="DZ/DZ_04_2/DZ_04_2.csproj" Id="af82a0eb-9fb1-43f6-a053-d9f1477f440b" />
+    <Project Path="DZ/DZ_07_01/DZ_07_01.csproj" Id="53546cae-fdf1-43ee-afc4-46ea52c9f084" />
   </Folder>
   <Project Path="AdoNetSample4/AdoNetSample4.csproj" Id="865367d6-92b8-4ffd-ac74-dfe698ac38d0" />
   <Project Path="ADO_NET/ADO_NET.csproj" Id="9b6d89dc-35f0-4e58-b8ad-59c57f27f11d" />

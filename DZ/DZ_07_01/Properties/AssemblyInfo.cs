@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // Общие сведения об этой сборке предоставляются следующим набором
 // набора атрибутов. Измените значения этих атрибутов для изменения сведений,
 // связанные с этой сборкой.
-[assembly: AssemblyTitle("DZ_05_01")]
+[assembly: AssemblyTitle("DZ_07_01")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("DZ_05_01")]
+[assembly: AssemblyProduct("DZ_07_01")]
 [assembly: AssemblyCopyright("Copyright ©  2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // Следующий GUID представляет идентификатор typelib, если этот проект доступен из модели COM
-[assembly: Guid("3a858902-3b8d-4e7c-ad98-74aefb5b0064")]
+[assembly: Guid("53546cae-fdf1-43ee-afc4-46ea52c9f084")]
 
 // Сведения о версии сборки состоят из указанных ниже четырех значений:
 //

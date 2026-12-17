@@ -424,3 +424,5 @@ FodyWeavers.xsd
 /BookStore/Properties/Resources.resx
 /BookStore/Properties/Settings.Designer.cs
 /BookStore/Properties/Settings.settings
+/DZ_07_01/Properties/AssemblyInfo.cs
+/DZ_07_01/packages.config
